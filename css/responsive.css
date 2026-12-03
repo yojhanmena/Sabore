@@ -1,0 +1,122 @@
+/* ==========================================================================
+   SABORÉ · responsive.css
+   Adaptación a tablet y móvil
+   ========================================================================== */
+
+/* ---------- Tablets grandes / portátiles pequeños ---------- */
+@media (max-width:1100px){
+  .search-mini--desktop{display:none;}
+  .header__inner{gap:18px;}
+  .detalle-grid{grid-template-columns:1fr;gap:38px;}
+  .detalle-aside{position:static;}
+  .editorial{grid-template-columns:1fr;}
+  .editorial__media{min-height:320px;}
+  .editorial__body{padding:48px 40px;}
+}
+
+/* ---------- Tablets ---------- */
+@media (max-width:900px){
+  .section{padding:70px 0;}
+  .section--tight{padding:44px 0 76px;}
+
+  /* Navegación móvil */
+  .hamburger{display:flex;}
+  .nav{
+    position:fixed;top:80px;left:0;right:0;
+    flex-direction:column;align-items:stretch;gap:0;
+    background:var(--crema);
+    border-bottom:1px solid var(--linea);
+    padding:0 5%;max-height:0;overflow:hidden;
+    transition:max-height .45s cubic-bezier(.22,.61,.36,1),padding .35s;
+    box-shadow:0 20px 30px rgba(32,32,29,.08);
+    margin-left:0;
+  }
+  body.nav-open .nav{max-height:520px;padding:18px 5% 26px;}
+  .nav a{padding:14px 0;border-bottom:1px solid var(--linea);font-size:.85rem;}
+  .nav a::after{display:none;}
+  .nav a.is-active{color:var(--verde);}
+  .search-mini--mobile{display:flex;margin-top:16px;width:100%;}
+  .search-mini--mobile input{width:100%;}
+
+  .header__actions{margin-left:auto;}
+
+  .hero{min-height:76vh;}
+  .hero__inner{padding:80px 0 72px;}
+
+  .detalle-hero{grid-template-columns:1fr;gap:32px;padding:36px 0 30px;}
+  .detalle-hero__media{aspect-ratio:16/10;}
+
+  .footer__grid{grid-template-columns:1fr 1fr;gap:36px;}
+}
+
+/* ---------- Móviles ---------- */
+@media (max-width:600px){
+  body{font-size:.96rem;}
+
+  .container{width:92%;}
+
+  .header__inner{min-height:68px;}
+  .logo{font-size:1.25rem;letter-spacing:.16em;}
+  .icon-btn,.hamburger{width:40px;height:40px;}
+  .nav{top:68px;}
+
+  .hero{min-height:74vh;}
+  .hero h1{font-size:clamp(2rem,8vw,2.7rem);}
+  .hero__sub{font-size:.96rem;}
+  .hero__search{padding:6px 6px 6px 16px;flex-wrap:nowrap;}
+  .hero__search .btn{padding:11px 16px;font-size:.7rem;}
+  .hero__actions .btn{width:100%;justify-content:center;}
+
+  .section{padding:56px 0;}
+  .section__head{margin-bottom:30px;gap:18px;}
+  .section__head h2{font-size:1.7rem;}
+
+  .grid--cats{grid-template-columns:repeat(2,1fr);gap:14px;}
+  .grid--recipes{grid-template-columns:1fr;gap:20px;}
+  .grid--countries{grid-template-columns:repeat(2,1fr);gap:14px;}
+  .cat-card__name{font-size:.95rem;}
+  .cat-card__count{font-size:.62rem;}
+
+  .filters{padding:18px;gap:12px;grid-template-columns:1fr 1fr;}
+  .filters__search{grid-column:1 / -1;}
+  .filters__reset{grid-column:1 / -1;}
+
+  .page-head{padding:48px 0 40px;}
+  .page-head h1{font-size:1.9rem;}
+
+  .editorial__body{padding:36px 26px;}
+  .editorial__body .btn{align-self:stretch;justify-content:center;}
+
+  .detalle-stats{grid-template-columns:repeat(2,1fr);gap:16px;}
+  .paso{grid-template-columns:42px 1fr;gap:.9rem;}
+  .paso__num{width:38px;height:38px;font-size:1rem;}
+  .panel{padding:22px;}
+  .detalle-acciones .btn{flex:1;justify-content:center;}
+
+  .footer__grid{grid-template-columns:1fr;gap:30px;}
+  .footer__bottom{flex-direction:column;text-align:center;}
+
+  #toast-container{left:16px;right:16px;bottom:16px;}
+  .toast{max-width:100%;}
+}
+
+/* ---------- Móviles pequeños ---------- */
+@media (max-width:400px){
+  .grid--cats{grid-template-columns:1fr;}
+  .grid--countries{grid-template-columns:1fr;}
+  .filters{grid-template-columns:1fr;}
+}
+
+/* ---------- Impresión ---------- */
+@media print{
+  .site-header,.site-footer,.detalle-acciones,.acciones-lista,
+  .breadcrumb,.fav-btn,#toast-container,.hero__actions{display:none !important;}
+
+  body{background:#fff;color:#000;font-size:11pt;}
+  .detalle-grid{display:block;}
+  .detalle-aside{position:static;}
+  .panel{border:0;padding:0;margin-bottom:18px;break-inside:avoid;}
+  .detalle-hero__media{max-width:320px;}
+  a[href]::after{content:"";}
+  .paso{break-inside:avoid;}
+}

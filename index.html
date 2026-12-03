@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="SABORÉ · Descubre sabores extraordinarios, explora recetas del mundo y convierte cada comida en una experiencia inolvidable.">
+<meta name="theme-color" content="#5C6B45">
+<title>SABORÉ · El placer de cocinar comienza aquí</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%235C6B45'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='34' fill='%23FBF8F3' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/animations.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="inicio">
+
+<header id="site-header" class="site-header"></header>
+
+<main>
+
+  <!-- ================= HERO ================= -->
+  <section class="hero">
+    <img class="hero__bg"
+         src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=1800&q=75"
+         alt="Mesa con ingredientes frescos lista para cocinar"
+         onerror="imgFallback(this)">
+    <div class="container hero__inner">
+      <p class="eyebrow eyebrow--light">Cocina del mundo en tu mesa</p>
+      <h1>El placer de cocinar comienza aquí.</h1>
+      <p class="hero__sub">Descubre sabores extraordinarios, explora nuevas recetas y convierte cada comida en una experiencia inolvidable.</p>
+
+      <form class="hero__search" action="recetas.html" method="get" role="search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input type="search" name="q" placeholder="Busca por plato, ingrediente o país…" aria-label="Buscar recetas">
+        <button type="submit" class="btn btn--primary btn--sm">Buscar</button>
+      </form>
+
+      <div class="hero__actions">
+        <a class="btn btn--primary" href="recetas.html">Explorar recetas</a>
+        <a class="btn btn--ghost" href="gastronomia.html">Descubrir sabores</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CATEGORÍAS ================= -->
+  <section class="section">
+    <div class="container">
+      <div class="section__head">
+        <div>
+          <p class="eyebrow">Explora por antojo</p>
+          <h2>Categorías para cada momento</h2>
+          <p>Desde un desayuno tranquilo hasta una cena memorable: encuentra la receta exacta que estás buscando.</p>
+        </div>
+        <a class="link-arrow" href="categorias.html">Ver todas las categorías <span>→</span></a>
+      </div>
+      <div class="grid grid--cats" id="home-categorias"></div>
+    </div>
+  </section>
+
+  <!-- ================= DESTACADAS ================= -->
+  <section class="section section--alt">
+    <div class="container">
+      <div class="section__head">
+        <div>
+          <p class="eyebrow">Selección del chef</p>
+          <h2>Recetas destacadas</h2>
+          <p>Platos elegidos por su equilibrio de sabor, técnica y presentación.</p>
+        </div>
+        <a class="link-arrow" href="recetas.html?orden=calificacion">Ver mejor calificadas <span>→</span></a>
+      </div>
+      <div class="grid grid--recipes" id="home-destacadas"></div>
+    </div>
+  </section>
+
+  <!-- ================= POPULARES ================= -->
+  <section class="section">
+    <div class="container">
+      <div class="section__head">
+        <div>
+          <p class="eyebrow">Lo más cocinado</p>
+          <h2>Recetas populares</h2>
+          <p>Las favoritas de nuestra comunidad, semana tras semana.</p>
+        </div>
+        <a class="link-arrow" href="recetas.html?orden=populares">Ver catálogo completo <span>→</span></a>
+      </div>
+      <div class="grid grid--recipes grid--4" id="home-populares"></div>
+    </div>
+  </section>
+
+  <!-- ================= INSPIRACIÓN ================= -->
+  <section class="section section--alt">
+    <div class="container">
+      <div class="editorial reveal">
+        <div class="editorial__media">
+          <img src="https://images.unsplash.com/photo-1466637574441-749b8f19452f?auto=format&fit=crop&w=1200&q=75"
+               alt="Manos cocinando sobre una mesa de madera" loading="lazy" onerror="imgFallback(this)">
+        </div>
+        <div class="editorial__body">
+          <p class="eyebrow eyebrow--light">Inspiración gastronómica</p>
+          <h2>Cocinar no es una tarea: es un lenguaje.</h2>
+          <p>Cada receta guarda una historia, un territorio y una forma de compartir. En SABORÉ reunimos técnicas tradicionales y miradas contemporáneas para que encuentres tu propia manera de cocinar.</p>
+          <p class="editorial__quote">«La cocina es el único arte que alimenta el cuerpo y el alma.»</p>
+          <a class="btn btn--accent" href="gastronomia.html">Recorrer el mundo</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= GASTRONOMÍA INTERNACIONAL ================= -->
+  <section class="section">
+    <div class="container">
+      <div class="section__head">
+        <div>
+          <p class="eyebrow">Cocinas del mundo</p>
+          <h2>Gastronomía internacional</h2>
+          <p>Un viaje por los países que han definido la forma en que comemos hoy.</p>
+        </div>
+        <a class="link-arrow" href="gastronomia.html">Ver todos los países <span>→</span></a>
+      </div>
+      <div class="grid grid--countries" id="home-paises"></div>
+    </div>
+  </section>
+
+</main>
+
+<footer id="site-footer" class="site-footer"></footer>
+
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+<script src="js/favoritos.js"></script>
+<script src="js/home.js"></script>
+</body>
+</html>

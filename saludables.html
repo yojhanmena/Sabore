@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Recetas saludables de SABORÉ: bajas en calorías, altas en proteína, vegetarianas, veganas y equilibradas.">
+<meta name="theme-color" content="#5C6B45">
+<title>Recetas saludables · SABORÉ</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%235C6B45'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='34' fill='%23FBF8F3' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/animations.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="saludables">
+
+<header id="site-header" class="site-header"></header>
+
+<main>
+
+  <section class="page-head page-head--verde">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Ruta de navegación">
+        <a href="index.html">Inicio</a><span>/</span><span>Saludables</span>
+      </nav>
+      <p class="eyebrow eyebrow--light">Comer bien, vivir mejor</p>
+      <h1>Recetas saludables</h1>
+      <p class="page-head__sub">Platos equilibrados, ligeros y llenos de sabor. Con información nutricional aproximada en cada receta.</p>
+    </div>
+  </section>
+
+  <section class="section section--tight">
+    <div class="container">
+
+      <div class="chips" id="chips-saludables" role="tablist" aria-label="Filtros de recetas saludables">
+        <button class="chip is-active" data-filtro="todos" role="tab" aria-selected="true">Todas</button>
+        <button class="chip" data-filtro="bajo-calorias" role="tab" aria-selected="false">Bajas en calorías</button>
+        <button class="chip" data-filtro="alto-proteina" role="tab" aria-selected="false">Altas en proteína</button>
+        <button class="chip" data-filtro="Desayunos" role="tab" aria-selected="false">Desayunos</button>
+        <button class="chip" data-filtro="Almuerzos" role="tab" aria-selected="false">Almuerzos</button>
+        <button class="chip" data-filtro="Cenas" role="tab" aria-selected="false">Cenas ligeras</button>
+        <button class="chip" data-filtro="vegetariana" role="tab" aria-selected="false">Vegetarianas</button>
+        <button class="chip" data-filtro="vegana" role="tab" aria-selected="false">Veganas</button>
+      </div>
+
+      <p class="results-bar__info" id="info-saludables" aria-live="polite"></p>
+      <div class="grid grid--recipes" id="grid-saludables"></div>
+
+      <div class="empty" id="empty-saludables" hidden>
+        <div class="empty__icon">🥗</div>
+        <h3>Aún no hay recetas en esta categoría</h3>
+        <p>Prueba con otro filtro para descubrir más opciones saludables.</p>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<footer id="site-footer" class="site-footer"></footer>
+
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+<script src="js/favoritos.js"></script>
+<script src="js/saludables.js"></script>
+</body>
+</html>

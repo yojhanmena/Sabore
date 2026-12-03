@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Explora el catálogo completo de recetas de SABORÉ: busca por nombre, ingrediente, categoría o país.">
+<meta name="theme-color" content="#5C6B45">
+<title>Recetas · SABORÉ</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%235C6B45'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='34' fill='%23FBF8F3' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/animations.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="recetas">
+
+<header id="site-header" class="site-header"></header>
+
+<main>
+
+  <section class="page-head">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Ruta de navegación">
+        <a href="index.html">Inicio</a><span>/</span><span>Recetas</span>
+      </nav>
+      <p class="eyebrow">Catálogo completo</p>
+      <h1>Todas nuestras recetas</h1>
+      <p class="page-head__sub">Filtra por categoría, tiempo, dificultad, país o tipo de alimentación y encuentra tu próxima comida.</p>
+    </div>
+  </section>
+
+  <section class="section section--tight">
+    <div class="container">
+
+      <!-- BUSCADOR + FILTROS -->
+      <form class="filters" id="filtros" autocomplete="off">
+        <div class="filters__search">
+          <label class="filters__label" for="f-q">Buscar</label>
+          <input type="search" id="f-q" name="q" placeholder="Ej: pollo, arroz, tomate…">
+        </div>
+
+        <div>
+          <label class="filters__label" for="f-cat">Categoría</label>
+          <select id="f-cat" name="cat"><option value="">Todas</option></select>
+        </div>
+
+        <div>
+          <label class="filters__label" for="f-pais">País</label>
+          <select id="f-pais" name="pais"><option value="">Todos</option></select>
+        </div>
+
+        <div>
+          <label class="filters__label" for="f-tiempo">Tiempo</label>
+          <select id="f-tiempo" name="tiempo">
+            <option value="">Cualquiera</option>
+            <option value="15">Hasta 15 min</option>
+            <option value="30">Hasta 30 min</option>
+            <option value="45">Hasta 45 min</option>
+            <option value="60">Hasta 60 min</option>
+          </select>
+        </div>
+
+        <div>
+          <label class="filters__label" for="f-dif">Dificultad</label>
+          <select id="f-dif" name="dif">
+            <option value="">Todas</option>
+            <option value="Fácil">Fácil</option>
+            <option value="Media">Media</option>
+            <option value="Alta">Alta</option>
+          </select>
+        </div>
+
+        <div>
+          <label class="filters__label" for="f-dieta">Alimentación</label>
+          <select id="f-dieta" name="dieta">
+            <option value="">Todas</option>
+            <option value="saludable">Saludable</option>
+            <option value="vegetariana">Vegetariana</option>
+            <option value="vegana">Vegana</option>
+            <option value="alto-proteina">Alta en proteína</option>
+            <option value="bajo-calorias">Baja en calorías</option>
+          </select>
+        </div>
+
+        <div>
+          <label class="filters__label" for="f-orden">Ordenar por</label>
+          <select id="f-orden" name="orden">
+            <option value="populares">Más populares</option>
+            <option value="calificacion">Mejor calificadas</option>
+            <option value="recientes">Más recientes</option>
+            <option value="tiempo">Menor tiempo</option>
+            <option value="alfabetico">Orden alfabético</option>
+          </select>
+        </div>
+
+        <div class="filters__reset">
+          <button type="button" class="btn btn--outline btn--sm" id="btn-limpiar">Limpiar filtros</button>
+        </div>
+      </form>
+
+      <div class="results-bar">
+        <p id="resultado-info" class="results-bar__info" aria-live="polite">Cargando recetas…</p>
+        <div class="loader" id="loader" hidden><span></span><span></span><span></span></div>
+      </div>
+
+      <div class="grid grid--recipes" id="resultados"></div>
+
+      <div class="empty" id="sin-resultados" hidden>
+        <div class="empty__icon">🍽️</div>
+        <h3>No encontramos recetas con esos criterios</h3>
+        <p>Prueba con menos filtros, revisa la ortografía o explora nuestro catálogo completo.</p>
+        <button class="btn btn--primary" type="button" id="btn-empty-reset">Ver todas las recetas</button>
+      </div>
+
+      <div class="load-more">
+        <button class="btn btn--outline" type="button" id="btn-cargar-mas" hidden>Cargar más recetas</button>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<footer id="site-footer" class="site-footer"></footer>
+
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+<script src="js/favoritos.js"></script>
+<script src="js/buscador.js"></script>
+<script src="js/filtros.js"></script>
+<script src="js/recetas.js"></script>
+</body>
+</html>

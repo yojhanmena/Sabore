@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Tus recetas guardadas en SABORÉ, siempre disponibles.">
+<meta name="theme-color" content="#5C6B45">
+<title>Mis favoritos · SABORÉ</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%235C6B45'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='34' fill='%23FBF8F3' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/animations.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="favoritos">
+
+<header id="site-header" class="site-header"></header>
+
+<main>
+  <section class="page-head">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Ruta de navegación">
+        <a href="index.html">Inicio</a><span>/</span><span>Mis favoritos</span>
+      </nav>
+      <p class="eyebrow">Tu recetario personal</p>
+      <h1>Mis favoritos</h1>
+      <p class="page-head__sub">Las recetas que guardaste quedan almacenadas en este navegador, incluso si lo cierras.</p>
+    </div>
+  </section>
+
+  <section class="section section--tight">
+    <div class="container">
+      <p class="results-bar__info" id="info-favoritos" aria-live="polite"></p>
+      <div class="grid grid--recipes" id="grid-favoritos"></div>
+
+      <div class="empty" id="empty-favoritos" hidden>
+        <div class="empty__icon">♡</div>
+        <h3>Todavía no tienes recetas guardadas</h3>
+        <p>Pulsa el corazón de cualquier receta para guardarla aquí y tenerla siempre a mano.</p>
+        <a class="btn btn--primary" href="recetas.html">Explorar el catálogo</a>
+      </div>
+
+      <div class="load-more" id="acciones-favoritos" hidden>
+        <button class="btn btn--outline btn--sm" type="button" id="btn-vaciar">Vaciar mis favoritos</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer id="site-footer" class="site-footer"></footer>
+
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+<script src="js/favoritos.js"></script>
+</body>
+</html>
